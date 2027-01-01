@@ -12,34 +12,24 @@ Prácticas, proyectos y material de las materias de la Facultad de Informática 
 
 ## Primer año
 
-| Materia | Lenguaje | Repo |
-|---|---|---|
-| Conceptos de Algoritmos, Datos y Programas (CADP) | Pascal | [Ver repo](https://github.com/Informatica-UNLP/CADP) |
-| Arquitectura de Computadoras | Assembly | [Ver repo](https://github.com/Informatica-UNLP/arquitectura-de-computadoras-P1) |
-
-<details>
-<summary><b>Taller de Programación (3 módulos)</b></summary>
-
-<br>
-
-| Módulo | Lenguaje | Repo |
-|---|---|---|
-| Imperativo | Pascal | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-imperativo) |
-| Objetos | Java | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-objetos) |
-| Concurrente | – | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-concurrente) |
-
-</details>
+| Materia | | Lenguaje | Repo |
+|---|---|---|---|
+| <b>CONCEPTOS DE ALGORITMOS DATOS Y PROGRAMAS</b> | | Pascal | [Ver repo](https://github.com/Informatica-UNLP/CADP) |
+| <b>ARQUITECTURA DE COMPUTADORAS</b>  | | Assembly | [Ver repo](https://github.com/Informatica-UNLP/arquitectura-de-computadoras-P1) |
+| <b>TALLER DE PROGRAMACIÓN</b> |Imperativo | Pascal | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-imperativo) | 
+| |Objetos | Java | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-objetos) |
+| |Concurrente | – | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-concurrente) |
 
 ## Segundo año
 
-| Materia | Lenguaje | Repo |
-|---|---|---|
-| Fundamentos de Organización de Datos (FOD) | Pascal | [Ver repo](https://github.com/Informatica-UNLP/FOD) |
-| Objetos 1 | Java | [Ver repo](https://github.com/Informatica-UNLP/Objetos-1) |
-| Ingeniería de Software 1 | – | [Ver repo](https://github.com/Informatica-UNLP/Ingenieria-de-Software-1) |
+| Materia | |Lenguaje | Repo |
+|---|---|---|---|
+| <b>FUNDAMENTOS DE ORGANIZACIÓN DE DATOS (FOD)</b> | | Pascal | [Ver repo](https://github.com/Informatica-UNLP/FOD) |
+| <b>ORIENTACIÓN A OBJETOS 1</b> | | Java | [Ver repo](https://github.com/Informatica-UNLP/Objetos-1) |
+| <b>INGENIERÍA DE SOFTWARE 1</b> | | – | [Ver repo](https://github.com/Informatica-UNLP/Ingenieria-de-Software-1) |
 
 ## Herramientas
 
 | Proyecto | Descripción | Repo |
 |---|---|---|
-| quantum | Simulador de planificación de CPU: FCFS, SJF, SRTF, Round Robin, Prioridades y Colas Multinivel, con E/S, aging y exportación del diagrama de Gantt | [Ver repo](https://github.com/Informatica-UNLP/quantum) |
+| quantum | Simulador de planificación de CPU | [Ver repo](https://github.com/Informatica-UNLP/quantum) |
