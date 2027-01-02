@@ -12,24 +12,27 @@ Prácticas, proyectos y material de las materias de la Facultad de Informática 
 
 ## Primer año
 
-| Materia | | Lenguaje | Repo |
-|---|---|---|---|
-| <b>CONCEPTOS DE ALGORITMOS DATOS Y PROGRAMAS</b> | | Pascal | [Ver repo](https://github.com/Informatica-UNLP/CADP) |
-| <b>ARQUITECTURA DE COMPUTADORAS</b>  | | Assembly | [Ver repo](https://github.com/Informatica-UNLP/arquitectura-de-computadoras-P1) |
-| <b>TALLER DE PROGRAMACIÓN</b> |Imperativo | Pascal | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-imperativo) | 
-| |Objetos | Java | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-objetos) |
-| |Concurrente | – | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-concurrente) |
+| Materia | - | Repositorio |
+|---|---|---|
+| <b>Primer cuatrimestre </b> |
+| CONCEPTOS DE ALGORITMOS DATOS Y PROGRAMAS |   | [Ver repo](https://github.com/Informatica-UNLP/CADP) |
+| ORGANIZACIÓN DE COMPUTADORAS |  | [Ver repo](https://github.com/Informatica-UNLP/organizacion-de-computadoras) |
+| <b>Segundo cuatrimestre</b> |
+| ARQUITECTURA DE COMPUTADORAS  | | [Ver repo](https://github.com/Informatica-UNLP/arquitectura-de-computadoras) |
+| TALLER DE PROGRAMACIÓN | Imperativo | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-imperativo) | 
+| | Objetos |  [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-objetos) |
+| | Concurrente | [Ver repo](https://github.com/Informatica-UNLP/taller-de-programacion-concurrente) |
 
 ## Segundo año
 
-| Materia | |Lenguaje | Repo |
-|---|---|---|---|
-| <b>FUNDAMENTOS DE ORGANIZACIÓN DE DATOS (FOD)</b> | | Pascal | [Ver repo](https://github.com/Informatica-UNLP/FOD) |
-| <b>ORIENTACIÓN A OBJETOS 1</b> | | Java | [Ver repo](https://github.com/Informatica-UNLP/Objetos-1) |
-| <b>INGENIERÍA DE SOFTWARE 1</b> | | – | [Ver repo](https://github.com/Informatica-UNLP/Ingenieria-de-Software-1) |
+| Materia | Repositorio |
+|---|---|
+| FUNDAMENTOS DE ORGANIZACIÓN DE DATOS (FOD) | [Ver repo](https://github.com/Informatica-UNLP/FOD) |
+| ORIENTACIÓN A OBJETOS 1 | [Ver repo](https://github.com/Informatica-UNLP/Objetos-1) |
+| INGENIERÍA DE SOFTWARE 1 | [Ver repo](https://github.com/Informatica-UNLP/Ingenieria-de-Software-1) |
 
 ## Herramientas
 
-| Proyecto | Descripción | Repo |
+| Proyecto | Descripción | Repositorio |
 |---|---|---|
 | quantum | Simulador de planificación de CPU | [Ver repo](https://github.com/Informatica-UNLP/quantum) |
